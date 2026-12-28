@@ -46,7 +46,7 @@
     border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: 0.88em; line-height: 1.6;
   }
   .alert-box strong { color: var(--red); }
-  .ended-table { opacity: 0.85; }
+  .ended-table { opacity: 0.9; }
   .footer {
     text-align: center; color: var(--text2); font-size: 0.75em;
     margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border);
@@ -64,11 +64,18 @@
 </head>
 <body>
 <h1>📊 持股建議追蹤表</h1>
-<p class="subtitle">老王 / 浦惠投顧 / PressPlay &nbsp;|&nbsp; 最後更新：2026/07/01 收盤</p>
+<p class="subtitle">老王 / 浦惠投顧 / PressPlay &nbsp;|&nbsp; 最後更新：2026/12/28 13:30 收盤</p>
 
-<!-- ========== 收盤總結 (7/1) ========== -->
-<div class="summary-card">
-  <div class="summary-title">📊 收盤總結 — 2026/07/01（三）瑞軒重挫轉虧、南電尖點回檔</div>
+<div class="alert-box">
+  <strong>🔴 重大警示（2026/12/28 追蹤恢復）：</strong>
+  自動化追蹤於 <strong>7/1 至 12/27 中斷約 6 個月</strong>，期間三檔持倉（8046 南電、2489 瑞軒、8021 尖點）<strong>已全數跌破各自停損規則</strong>。
+  依「觸及即標記退出」原則已移至「已結束持倉」，出場日/價為依歷史收盤價<strong>回溯推定</strong>，請 Shelly 確認實際出場價。
+  若實際未出場，12/28 收盤浮虧為 南電 -47.99%／瑞軒 -35.02%／尖點 -58.41%。<strong>目前無進行中持倉。</strong>
+</div>
+
+<!-- ========== 收盤總結 (12/28) ========== -->
+<div class="summary-card" style="border: 2px solid #d32f2f;">
+  <div class="summary-title">📊 收盤總結 — 2026/12/28（一）🔴 追蹤恢復・三檔全數停損確認</div>
   <table>
     <thead>
       <tr><th>股票</th><th>收盤價</th><th>日漲跌</th><th>漲跌幅%</th><th>距推薦日%</th><th>停損狀態</th></tr>
@@ -76,125 +83,60 @@
     <tbody>
       <tr>
         <td><strong>8046</strong> 南電</td>
-        <td class="num">1175.00</td>
-        <td class="num"><span class="down">-10.00</span></td>
-        <td class="num"><span class="down">-0.84%</span></td>
-        <td class="num"><span class="up">+34.79%</span></td>
-        <td><span class="status-ok">✅ 正常</span><br><small style="font-size:0.7em;color:var(--text2)">✅ 站穩5MA(1122)/10MA(1009.70)/月線(935.20)</small></td>
+        <td class="num">453.50</td>
+        <td class="num"><span class="down">-6.00</span></td>
+        <td class="num"><span class="down">-1.31%</span></td>
+        <td class="num"><span class="down">-47.99%</span></td>
+        <td><span class="status-stop">🔴 停損</span><br><small style="font-size:0.7em;color:var(--text2)">🔴 停損｜低於5MA(474.20)/10MA(491.75)/月線(594.02)</small></td>
       </tr>
       <tr>
         <td><strong>2489</strong> 瑞軒</td>
-        <td class="num">40.90</td>
-        <td class="num"><span class="down">-2.40</span></td>
-        <td class="num"><span class="down">-5.54%</span></td>
-        <td class="num"><span class="down">-3.88%</span></td>
-        <td><span class="status-ok">✅ 正常</span><br><small style="font-size:0.7em;color:#f0a520">⚠️ 距停損37.5有9.1%，跌破5MA(42.76)/10MA(45.77)/月線(45.22)</small></td>
+        <td class="num">27.65</td>
+        <td class="num"><span class="down">-0.40</span></td>
+        <td class="num"><span class="down">-1.43%</span></td>
+        <td class="num"><span class="down">-35.02%</span></td>
+        <td><span class="status-stop">🔴 停損</span><br><small style="font-size:0.7em;color:var(--text2)">🔴 停損｜低於37.5達26.3%，低於三均線</small></td>
       </tr>
       <tr>
         <td><strong>8021</strong> 尖點</td>
-        <td class="num">561.00</td>
-        <td class="num"><span class="down">-13.00</span></td>
-        <td class="num"><span class="down">-2.26%</span></td>
-        <td class="num"><span class="up">+21.12%</span></td>
-        <td><span class="status-ok">✅ 正常</span><br><small style="font-size:0.7em;color:var(--text2)">✅ 站穩5MA(549.80)/10MA(555.20)/月線(527.95)</small></td>
+        <td class="num">193.00</td>
+        <td class="num"><span class="down">-4.00</span></td>
+        <td class="num"><span class="down">-2.03%</span></td>
+        <td class="num"><span class="down">-58.41%</span></td>
+        <td><span class="status-stop">🔴 停損</span><br><small style="font-size:0.7em;color:var(--text2)">🔴 停損｜低於5MA(203.00)/10MA(211.00)/月線(246.85)</small></td>
       </tr>
     </tbody>
   </table>
   <div class="summary-note">
-    <span class="good"><strong>📊 7/1 收盤摘要（3檔進行中）：</strong></span><br>
-    <span class="good">🔥 <strong>8046 南電</strong>：小回-0.84%收1,175，仍站穩三條均線，距推薦+34.79%維持超強勢多頭</span><br>
-    <span class="good">✅ <strong>8021 尖點</strong>：回檔-2.26%收561，站穩三條均線，距推薦+21.12%穩健獲利，昨近漲停後正常回檔</span><br>
-    <span class="warn">⚠️ <strong>2489 瑞軒</strong>：🔴 重挫-5.54%收40.90轉虧(-3.88%)！跌破5MA/10MA/月線三條均線，距停損37.5仍有9.1%空間，技術面明顯轉弱需密切關注</span><br>
-    <span style="color:var(--text2)">📉 已結束：威盛/神盾/凡甲/晶豪科/欣銓/宏齊/茂矽/旺宏/元晶 共9檔</span>
+    <span class="danger"><strong>📌 三檔停損回溯推定（依各股停損規則，7/2–12/27 無逐日資料）：</strong></span><br>
+    <span class="warn">• <strong>8021 尖點</strong>：7/6 收530首破三均線（推定+14.22%出場）；12/28 收193，累計-58.41%</span><br>
+    <span class="danger">• <strong>2489 瑞軒</strong>：7/14 收36.0首破固定停損37.5（推定-15.39%出場）；12/28 收27.65，距37.5低26.3%</span><br>
+    <span class="danger">• <strong>8046 南電</strong>：7/20 收1,105首破三均線（推定+26.72%出場）；12/28 收453.5，累計-47.99%</span><br>
+    <span style="color:var(--text2)">⚠️ 以上出場日/價為回溯推定，非實際成交價。若實際未出場，12/28 浮虧：南電 -418,500／瑞軒 -14,900／尖點 -271,000 TWD/張</span>
   </div>
-</div>
-
-<!-- ========== 進行中持倉 ========== -->
-<div class="card">
-  <h2 style="font-size:1.1em; margin-bottom:10px;">📊 8046 南電</h2>
-  <table>
-    <tr><td style="text-align:left;width:30%"><strong>推薦日</strong></td><td style="text-align:left">2026/05/21 收盤：<strong>872.00</strong></td></tr>
-    <tr><td style="text-align:left"><strong>產業類別</strong></td><td style="text-align:left">IC基板／ABF載板 — 大摩看多ABF產業</td></tr>
-    <tr><td style="text-align:left"><strong>停損規則</strong></td><td style="text-align:left">跌破五日、十日與月均線停損</td></tr>
-  </table>
-  <p style="margin-top:10px;">
-    <span class="tag">7/1 收盤：1175.00</span>
-    <span class="tag" style="color:#388e3c">日漲跌：-0.84%</span>
-    <span class="tag" style="color:#d32f2f">距推薦：+34.79%</span>
-    <span class="tag">✅ 站穩5MA(1122)/10MA(1009.70)/月線(935.20)</span>
-  </p>
-</div>
-<div class="card">
-  <h2 style="font-size:1.1em; margin-bottom:10px;">📊 2489 瑞軒</h2>
-  <table>
-    <tr><td style="text-align:left;width:30%"><strong>推薦日</strong></td><td style="text-align:left">2026/05/20 收盤：<strong>42.55</strong></td></tr>
-    <tr><td style="text-align:left"><strong>產業類別</strong></td><td style="text-align:left">光通訊／顯示器代工轉型矽光子</td></tr>
-    <tr><td style="text-align:left"><strong>停損規則</strong></td><td style="text-align:left">跌破波段低點 37.5 元停損</td></tr>
-  </table>
-  <p style="margin-top:10px;">
-    <span class="tag">7/1 收盤：40.90</span>
-    <span class="tag" style="color:#388e3c">日漲跌：-5.54%</span>
-    <span class="tag" style="color:#388e3c">距推薦：-3.88%</span>
-    <span class="tag" style="color:#f0a520">⚠️ 距停損37.5有9.1%，跌破5MA(42.76)/10MA(45.77)/月線(45.22)</span>
-  </p>
-</div>
-<div class="card">
-  <h2 style="font-size:1.1em; margin-bottom:10px;">📊 8021 尖點</h2>
-  <table>
-    <tr><td style="text-align:left;width:30%"><strong>推薦日</strong></td><td style="text-align:left">2026/05/25 收盤：<strong>464.00</strong></td></tr>
-    <tr><td style="text-align:left"><strong>產業類別</strong></td><td style="text-align:left">半導體封測／IC測試載板</td></tr>
-    <tr><td style="text-align:left"><strong>停損規則</strong></td><td style="text-align:left">跌破五日、十日與月均線停損</td></tr>
-  </table>
-  <p style="margin-top:10px;">
-    <span class="tag">7/1 收盤：561.00</span>
-    <span class="tag" style="color:#388e3c">日漲跌：-2.26%</span>
-    <span class="tag" style="color:#d32f2f">距推薦：+21.12%</span>
-    <span class="tag">✅ 站穩5MA(549.80)/10MA(555.20)/月線(527.95)</span>
-  </p>
 </div>
 
 <!-- ========== 已結束持倉 ========== -->
 <div class="card">
-  <h2 style="font-size:1.1em; margin-bottom:14px;">📋 已結束持倉（共9檔）</h2>
+  <h2 style="font-size:1.1em; margin-bottom:14px;">📋 已結束持倉（共12檔）</h2>
   <table class="ended-table">
     <thead>
       <tr><th>日期</th><th>股票</th><th>名稱</th><th>推薦價</th><th>出場價</th><th>損益%</th><th>天數</th><th>出場原因</th></tr>
     </thead>
     <tbody>
       <tr>
-        <td>2026/06/11</td><td>6443</td><td>元晶</td>
-        <td class="num">43.25</td><td class="num">40.00</td>
-        <td class="num"><span class="down">-7.51%</span></td>
-        <td>13</td>
-        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破月均線(40.56)停損出場</td>
-      </tr>
-      <tr>
-        <td>2026/06/10</td><td>6168</td><td>宏齊</td>
-        <td class="num">26.35</td><td class="num">23.85</td>
-        <td class="num"><span class="down">-9.49%</span></td>
-        <td>16</td>
-        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破季均線停損出場</td>
-      </tr>
-      <tr>
-        <td>2026/06/10</td><td>2342</td><td>茂矽</td>
-        <td class="num">43.15</td><td class="num">38.85</td>
-        <td class="num"><span class="down">-9.97%</span></td>
-        <td>12</td>
-        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破月均線停損出場</td>
-      </tr>
-      <tr>
-        <td>2026/06/10</td><td>2337</td><td>旺宏</td>
-        <td class="num">160.50</td><td class="num">135.00</td>
-        <td class="num"><span class="down">-15.89%</span></td>
-        <td>11</td>
-        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破季均線停損出場</td>
+        <td>2026/05/28</td><td>2388</td><td>威盛</td>
+        <td class="num">86.00</td><td class="num">74.40</td>
+        <td class="num"><span class="down">-13.49%</span></td>
+        <td>5</td>
+        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破5MA/10MA/月均線停損出場</td>
       </tr>
       <tr>
         <td>2026/06/09</td><td>6462</td><td>神盾</td>
         <td class="num">140.50</td><td class="num">112.00</td>
         <td class="num"><span class="down">-20.28%</span></td>
         <td>14</td>
-        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破月均線停損出場 — 連八日下跌後破月線(129.6)，距推薦虧20.3%</td>
+        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破月均線停損出場</td>
       </tr>
       <tr>
         <td>2026/06/09</td><td>3526</td><td>凡甲</td>
@@ -218,18 +160,60 @@
         <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破5MA/10MA停損出場</td>
       </tr>
       <tr>
-        <td>2026/05/28</td><td>2388</td><td>威盛</td>
-        <td class="num">86.00</td><td class="num">74.40</td>
-        <td class="num"><span class="down">-13.49%</span></td>
-        <td>5</td>
-        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破5MA/10MA/月均線停損出場</td>
+        <td>2026/06/10</td><td>6168</td><td>宏齊</td>
+        <td class="num">26.35</td><td class="num">23.85</td>
+        <td class="num"><span class="down">-9.49%</span></td>
+        <td>16</td>
+        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破季均線停損出場</td>
+      </tr>
+      <tr>
+        <td>2026/06/10</td><td>2342</td><td>茂矽</td>
+        <td class="num">43.15</td><td class="num">38.85</td>
+        <td class="num"><span class="down">-9.97%</span></td>
+        <td>12</td>
+        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破月均線停損出場</td>
+      </tr>
+      <tr>
+        <td>2026/06/10</td><td>2337</td><td>旺宏</td>
+        <td class="num">160.50</td><td class="num">135.00</td>
+        <td class="num"><span class="down">-15.89%</span></td>
+        <td>11</td>
+        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破季均線停損出場</td>
+      </tr>
+      <tr>
+        <td>2026/06/11</td><td>6443</td><td>元晶</td>
+        <td class="num">43.25</td><td class="num">40.00</td>
+        <td class="num"><span class="down">-7.51%</span></td>
+        <td>13</td>
+        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 跌破月均線(40.56)停損出場</td>
+      </tr>
+      <tr>
+        <td>2026/07/06</td><td>8021</td><td>尖點</td>
+        <td class="num">464.00</td><td class="num">530.00</td>
+        <td class="num"><span class="up">+14.22%</span></td>
+        <td>42</td>
+        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 回溯推定：7/6收530首破三均線（若未出場，12/28累計-58.41%）</td>
+      </tr>
+      <tr>
+        <td>2026/07/14</td><td>2489</td><td>瑞軒</td>
+        <td class="num">42.55</td><td class="num">36.00</td>
+        <td class="num"><span class="down">-15.39%</span></td>
+        <td>55</td>
+        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 回溯推定：7/14收36.0首破固定停損37.5（若未出場，12/28累計-35.02%）</td>
+      </tr>
+      <tr>
+        <td>2026/07/20</td><td>8046</td><td>南電</td>
+        <td class="num">872.00</td><td class="num">1105.00</td>
+        <td class="num"><span class="up">+26.72%</span></td>
+        <td>60</td>
+        <td style="text-align:left; white-space:normal; max-width:240px;">🔴 回溯推定：7/20收1,105首破三均線（若未出場，12/28累計-47.99%）</td>
       </tr>
     </tbody>
   </table>
 </div>
 
 <div class="footer">
-  資料來源：PressPlay 浦惠投顧專欄 / 收盤數據：TWSE 官方 API &nbsp;|&nbsp; 更新於 2026/06/29 收盤
+  資料來源：PressPlay 浦惠投顧專欄 / 收盤數據：TWSE 官方 API & Yahoo Finance &nbsp;|&nbsp; 更新於 2026/12/28 13:30
 </div>
 </body>
 </html>
